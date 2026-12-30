@@ -13,7 +13,7 @@ class Migration(migrations.Migration):
     initial = True
 
     dependencies = [
-         ('location', '0001_initial'),
+         ('location', '0007_auto_20211103_1046'),
     ]
 
     operations = [
